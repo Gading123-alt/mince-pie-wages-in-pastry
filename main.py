@@ -22,7 +22,9 @@ EXCUSE = (
 def main() -> None:
     # The gate accepts 1 to 160 characters; fail loudly rather than
     # silently shipping an invalid line if the excuse is ever edited.
-    assert 1 <= len(EXCUSE) <= 160, len(EXCUSE)
+    # The final line is measured at exactly 147 characters.
+    assert len(EXCUSE) == 147, len(EXCUSE)
+    assert EXCUSE.endswith("His plate is set. Empty.")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     entry_path = os.path.join(output_dir, "entry.txt")
