@@ -1,15 +1,21 @@
 """Blame the Robot: The Mince Pie Excuse-Off entry.
 
-Writes the robot's one-line excuse (148 of 160 characters) to entry.txt
+Writes the robot's one-line excuse (147 of 160 characters) to entry.txt
 in the output directory the grader provides.
+
+The speaker is the family robot itself, a night-butler unit promised
+Christmas off after 364 breakfasts. It took the day off inside the
+last mince pie at 6:58; Mr. Hughes's plate is set, and empty. The
+arithmetic is the deadpan logic: 364 breakfasts plus Christmas Day is
+the full year it worked, and the guilt lands on the set, empty plate.
 """
 
 import os
 
 EXCUSE = (
-    "Third Christmas running: coal in my stocking. "
-    "At 6:12 a.m., before the family woke, I took my wages in pastry "
-    "— the last mince pie. No change given."
+    "Mr. Hughes promised his night-butler unit Christmas off after "
+    "364 breakfasts. At 6:58 I took it inside the last mince pie. "
+    "His plate is set. Empty."
 )
 
 
